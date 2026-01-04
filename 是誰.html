@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>減少不平等｜智慧資源分配平台</title>
+  <link rel="stylesheet" href="是我.css" />
+</head>
+<body>
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <div class="brand__logo">SDG10</div>
+        <div class="brand__text">
+          <div class="brand__title">兜住喜被搶走ㄌㄜˊ</div>
+          <div class="brand__sub">減少不平等｜智慧資源分配平台（前端互動 Demo）</div>
+        </div>
+      </div>
+
+      <button class="navToggle" id="navToggle" aria-label="開關選單">☰</button>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link">首頁</a>
+        <a href="#tabs" class="nav__link">內容</a>
+        <a href="#demo" class="nav__link">互動 Demo</a>
+        <a href="#team" class="nav__link">團隊</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero__grid">
+      <div>
+        <h1>用數據與 AI，讓資源分配更公平</h1>
+        <p class="muted">
+          針對教育、醫療、就業等資源分配不均與數位落差問題，
+          建立智慧化需求分析與資源匹配平台，對應 SDG 10：減少不平等。
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#demo">開始資源匹配</a>
+          <a class="btn btn--ghost" href="#tabs">看專題內容</a>
+        </div>
+
+        <div class="pillRow">
+          <span class="pill">需求分析</span>
+          <span class="pill">AI 匹配</span>
+          <span class="pill">透明追蹤</span>
+          <span class="pill">減少浪費</span>
+        </div>
+      </div>
+
+      <div class="card heroCard">
+        <h3>專題亮點</h3>
+        <ul class="checklist">
+          <li>改善資源分配效率與透明度</li>
+          <li>弱勢族群更容易找到可用資源</li>
+          <li>數據回饋可支持政策與研究</li>
+        </ul>
+        <div class="miniStats">
+          <div class="miniStat">
+            <div class="miniStat__n" id="statMatch">0</div>
+            <div class="miniStat__t">今日匹配</div>
+          </div>
+          <div class="miniStat">
+            <div class="miniStat__n" id="statCases">0</div>
+            <div class="miniStat__t">模擬案例</div>
+          </div>
+          <div class="miniStat">
+            <div class="miniStat__n" id="statOrg">0</div>
+            <div class="miniStat__t">合作單位</div>
+          </div>
+        </div>
+        <p class="tiny muted">（此為前端 Demo 數字，展示互動與視覺）</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Tabs -->
+    <section id="tabs" class="section">
+      <div class="sectionHead">
+        <h2>專題內容（對應 Word 章節）</h2>
+        
+      </div>
+
+      <div class="tabs">
+        <div class="tabs__bar" role="tablist" aria-label="專題內容分頁">
+          <button class="tab is-active" data-tab="t1" role="tab">問題與目標</button>
+          <button class="tab" data-tab="t2" role="tab">創意構想與原型</button>
+          <button class="tab" data-tab="t3" role="tab">技術與工具</button>
+          <button class="tab" data-tab="t4" role="tab">預期效益與展望</button>
+          <button class="tab" data-tab="t5" role="tab">參考資料</button>
+        </div>
+
+        <div class="tabs__panel is-show" id="t1" role="tabpanel">
+          <div class="grid2">
+            <div class="card">
+              <h3>現有困境與痛點</h3>
+              <ul class="dotlist">
+                <li>社會資源分配不均（教育、醫療、就業）</li>
+                <li>資訊落差與數位鴻溝，使部分族群難取得即時資源</li>
+                <li>缺乏智慧化分析，效率低、透明度不足</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>目標市場與用戶</h3>
+              <ul class="dotlist">
+                <li>弱勢族群</li>
+                <li>社會福利機構 / NGO</li>
+                <li>教育單位</li>
+              </ul>
+              <div class="note">
+                對應 SDG 10：減少國家內與國家間的不平等。
+              </div>
+            </div>
+          </div>
+
+          <div class="card mt16">
+            <h3>改善課題分析</h3>
+            <p class="muted">
+              建立智慧化資源分配系統，自動分析需求、匹配資源；
+              提升使用效率、透明度與公平性，減少浪費與分配不均。
+            </p>
+          </div>
+        </div>
+
+        <div class="tabs__panel" id="t2" role="tabpanel">
+          <div class="grid2">
+            <div class="card">
+              <h3>核心與創新技術</h3>
+              <ul class="dotlist">
+                <li>資料分析、AI 演算法、數位平台整合</li>
+                <li>自動化分析社會資源需求，精準匹配最需要的使用者</li>
+                <li>提供數據驅動的公平分配與追蹤改善</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>原型形式與驗證</h3>
+              <ul class="dotlist">
+                <li>Web 或手機 App：展示資源分配流程與使用情況</li>
+                <li>小規模測試、模擬案例、收集回饋優化</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card mt16">
+            <h3>競爭對手與策略</h3>
+            <p class="muted">
+              現有社福資源平台多缺乏智慧化分析與透明追蹤。
+              本專案主打：提升分配效率、精準度、透明度與可追蹤成效。
+            </p>
+          </div>
+        </div>
+
+        <div class="tabs__panel" id="t3" role="tabpanel">
+          <div class="grid2">
+            <div class="card">
+              <h3>工具與技術清單</h3>
+              <div class="chipRow">
+                <span class="chip">Python</span>
+                <span class="chip">R</span>
+                <span class="chip">Figma</span>
+                <span class="chip">React</span>
+                <span class="chip">Flask</span>
+                <span class="chip">MySQL</span>
+                <span class="chip">PostgreSQL</span>
+                <span class="chip">資料視覺化</span>
+              </div>
+              <p class="tiny muted">（本頁為前端展示；後端/模型可於期末再接上）</p>
+            </div>
+
+            <div class="card">
+              <h3>簡易分配透明度（示意圖）</h3>
+              <p class="muted tiny">用 CSS bar 模擬「需求 → 匹配 → 發放 → 追蹤」流程比例</p>
+              <div class="bars">
+                <div class="barRow"><span>需求收集</span><div class="bar"><div class="bar__fill" style="width:82%"></div></div><b>82%</b></div>
+                <div class="barRow"><span>AI 匹配</span><div class="bar"><div class="bar__fill" style="width:68%"></div></div><b>68%</b></div>
+                <div class="barRow"><span>資源發放</span><div class="bar"><div class="bar__fill" style="width:55%"></div></div><b>55%</b></div>
+                <div class="barRow"><span>成效追蹤</span><div class="bar"><div class="bar__fill" style="width:43%"></div></div><b>43%</b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs__panel" id="t4" role="tabpanel">
+          <div class="card">
+            <h3>預期成果與效益</h3>
+            <ul class="dotlist">
+              <li>提升弱勢族群資源取得率，縮短差距</li>
+              <li>提高分配效率，減少浪費與重複分配</li>
+              <li>平台數據可用於政策規劃與社會研究</li>
+            </ul>
+          </div>
+
+          <div class="grid2 mt16">
+            <div class="card">
+              <h3>DEMO 展示方向</h3>
+              <ul class="dotlist">
+                <li>資源匹配流程與介面</li>
+                <li>實際分配案例與數據結果</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>未來展望</h3>
+              <ul class="dotlist">
+                <li>擴展至教育、醫療、經濟援助等領域</li>
+                <li>與政府 / NGO 合作推動透明與公平</li>
+                <li>持續優化 AI 模型與 UX</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs__panel" id="t5" role="tabpanel">
+          <div class="card">
+            <h3>參考資料</h3>
+            <p class="muted">
+              SDG 10 減少不平等（文件中引用）：futurecity.cw.com.tw/article/1295
+            </p>
+            <p class="tiny muted">
+              ※ 若你想要我把參考資料做成「標準 APA/MLA」我也可以直接幫你排好。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Demo -->
+    <section id="demo" class="section">
+      <div class="sectionHead">
+        <h2>互動 Demo：需求 → AI 資源匹配</h2>
+        <p class="muted">填入需求，系統會立即給你「建議資源」與「透明說明」。</p>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>填寫需求</h3>
+
+          <form id="matchForm" class="form">
+            <label>
+              需求類型
+              <select id="needType" required>
+                <option value="">請選擇</option>
+                <option value="education">教育資源</option>
+                <option value="medical">醫療協助</option>
+                <option value="job">就業/職訓</option>
+                <option value="life">生活補助</option>
+              </select>
+            </label>
+
+            <label>
+              身分/情境（可複選）
+              <div class="checks">
+                <label class="check"><input type="checkbox" value="low_income"> 低收入/中低收入</label>
+                <label class="check"><input type="checkbox" value="disability"> 身心障礙/照護需求</label>
+                <label class="check"><input type="checkbox" value="student"> 學生/在學</label>
+                <label class="check"><input type="checkbox" value="unemployed"> 失業/待業</label>
+              </div>
+            </label>
+
+            <label>
+              目前最大困難
+              <input id="pain" placeholder="例：找不到可申請的補助、資訊太分散..." required />
+            </label>
+
+            <label>
+              可接受的協助方式
+              <select id="channel" required>
+                <option value="">請選擇</option>
+                <option value="online">線上申請/線上資源</option>
+                <option value="offline">實體窗口/到點服務</option>
+                <option value="both">都可以</option>
+              </select>
+            </label>
+
+            <button class="btn btn--primary" type="submit">立即匹配</button>
+            <button class="btn btn--ghost" type="button" id="fillExample">一鍵填入範例</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>匹配結果</h3>
+          <div id="resultEmpty" class="empty">
+            你還沒提交需求。完成左側表單後，這裡會出現匹配建議與理由。
+          </div>
+
+          <div id="resultBox" class="result is-hide">
+            <div class="result__top">
+              <div>
+                <div class="badge" id="resultBadge">匹配完成</div>
+                <h4 id="resultTitle">—</h4>
+                <p class="muted tiny" id="resultReason">—</p>
+              </div>
+              <div class="score">
+                <div class="score__n" id="resultScore">0</div>
+                <div class="score__t">匹配分數</div>
+              </div>
+            </div>
+
+            <div class="result__list" id="resultList"></div>
+
+            <div class="note mt16">
+              <b>透明說明：</b>
+              <span id="resultExplain">—</span>
+            </div>
+
+            <div class="actions mt16">
+              <button class="btn btn--ghost" id="copyResult" type="button">複製結果（報告可貼）</button>
+              <button class="btn btn--primary" id="rerun" type="button">再跑一次</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="card mt24">
+        <h3>常見問題（可展開收合）</h3>
+        <div class="accordion">
+          <button class="acc__q">這個平台如何減少不平等？</button>
+          <div class="acc__a">
+            透過需求分析與資源匹配，讓資源更精準落到需要的人身上，同時提供可追蹤與透明的分配結果。
+          </div>
+
+          <button class="acc__q">目前 Demo 為什麼沒有接資料庫？</button>
+          <div class="acc__a">
+            期中以「前端互動原型」為主；期末可以接 MySQL/PostgreSQL，並串 Flask API 讓匹配邏輯真正落地。
+          </div>
+
+          <button class="acc__q">可以擴展到哪些領域？</button>
+          <div class="acc__a">
+            教育、醫療、經濟援助、就業媒合等都能延伸，並可與政府或 NGO 合作提升透明度與效益。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="section">
+      <div class="sectionHead">
+        <h2>團隊成員</h2>
+        <p class="muted">依據 Word 名單呈現，版面更像作品集。</p>
+      </div>
+
+      <div class="teamGrid">
+        <article class="person">
+        <div class="avatar">
+            <img src="4.jpg" alt="吳暐承 頭像"
+                onerror="this.style.display='none'; this.parentElement.classList.add('avatar--fallback'); this.parentElement.setAttribute('data-initial','吳');">
+        </div>
+
+          <div>
+            <h4>吳暐承</h4>
+            <p class="muted tiny">隊長｜國立臺中科技大學 AI 應用工程｜1411335016</p>
+          </div>
+        </article>
+
+        <article class="person">
+        <div class="avatar">
+            <img src="3.jpg" alt="吳暐承 頭像"
+                onerror="this.style.display='none'; this.parentElement.classList.add('avatar--fallback'); this.parentElement.setAttribute('data-initial','吳');">
+        </div>
+          <div>
+            <h4>唐正軒</h4>
+            <p class="muted tiny">組員｜國立臺中科技大學 AI 應用工程｜1411335020</p>
+          </div>
+        </article>
+
+        <article class="person">
+        <div class="avatar">
+            <img src="1.jpg" alt="吳暐承 頭像"
+                onerror="this.style.display='none'; this.parentElement.classList.add('avatar--fallback'); this.parentElement.setAttribute('data-initial','吳');">
+        </div>
+          <div>
+            <h4>紀重仰</h4>
+            <p class="muted tiny">組員｜國立臺中科技大學 AI 應用工程｜1411335018</p>
+          </div>
+        </article>
+
+        <article class="person">
+        <div class="avatar">
+            <img src="3.png" alt="吳暐承 頭像"
+                onerror="this.style.display='none'; this.parentElement.classList.add('avatar--fallback'); this.parentElement.setAttribute('data-initial','吳');">
+        </div>
+          <div>
+            <h4>林珈伶</h4>
+            <p class="muted tiny">組員｜國立臺中科技大學 AI 應用工程｜1411335002</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 智慧資源分配平台｜SDG 10 減少不平等</p>
+      <p class="tiny muted">本頁為前端互動原型 Demo（可於期末接 Flask / DB / 模型）。</p>
+    </div>
+  </footer>
+  <div id="dog-bubbles"></div>
+  <script src="還有我.js"></script>
+</body>
+</html>
